@@ -1,1 +1,1 @@
-print(game.ServerScriptService:GetChildren())()
+print(game.ServerScriptService:GetChildren())
